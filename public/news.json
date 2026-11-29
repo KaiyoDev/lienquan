@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T00:17:57.367900",
+  "last_updated": "2026-11-29T08:27:40.273306",
   "total_news": 100,
   "news": [
     {
@@ -991,6 +991,19 @@
       "priority": 1
     },
     {
+      "id": "562b1358affc",
+      "title": "Trên tay JBL Quantum 520 sau 1 tuần trải nghiệm: Đẹp, êm, thời thượng, cực \"hợp vía\" với thế hệ game thủ trẻ",
+      "link": "https://gamek.vn/tren-tay-jbl-quantum-520-sau-1-tuan-trai-nghiem-dep-em-thoi-thuong-cuc-hop-via-voi-the-he-game-thu-tre-178261128231228887.chn",
+      "summary": "Gọn nhẹ, êm ái với thiết kế đa sắc màu cá tính cùng loạt công nghệ âm thanh định hướng chuẩn xác, JBL Quantum 520 không chỉ là trợ thủ đắc lực trong mọi trận đấu rank mà còn là món phụ kiện thời trang lý tưởng.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/11/28/avatar1795881986974-1795881987412453612649.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-11-29T08:27:22.283687",
+      "category": "tin tức",
+      "priority": 2
+    },
+    {
       "id": "1dee58682a66",
       "title": "Độc quyền: Chủ tịch SEAEF Đỗ Việt Hùng: Union 2028 là bước ngoặt lịch sử, đây chính là tương lai, là cơ hội của các bạn!",
       "link": "https://gamek.vn/doc-quyen-chu-tich-seaef-do-viet-hung-union-2028-la-buoc-ngoat-lich-su-day-chinh-la-tuong-lai-la-co-hoi-cua-cac-ban-178261128111910964.chn",
@@ -1287,19 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-11-14T09:57:35.557816",
       "category": "tin tức",
-      "priority": 2
-    },
-    {
-      "id": "fb49b6754708",
-      "title": "Lộ trình thể thao điện tử Liên Minh Huyền Thoại trong năm 2027",
-      "link": "https://gamek.vn/lo-trinh-the-thao-dien-tu-lien-minh-huyen-thoai-trong-nam-2027-178261114134048072.chn",
-      "summary": "Hãy tìm hiểu những thông tin mới nhất về chặng đường Thể thao điện tử (Esports) trong những mùa giải sắp tới của bộ môn Liên Minh Huyền Thoại (LMHT)!",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/11/14/avatar1794638163576-17946381662301875426883.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-11-14T09:57:37.138866",
-      "category": "esports",
       "priority": 2
     }
   ]
