@@ -1,7 +1,33 @@
 {
-  "last_updated": "2026-12-01T09:51:50.345536",
+  "last_updated": "2026-12-02T07:43:09.539507",
   "total_news": 100,
   "news": [
+    {
+      "id": "8d0dd97ff665",
+      "title": "Thông báo SSM96",
+      "link": "https://lienquan.garena.vn/ssm96/",
+      "summary": "<p>&#160; Kính gửi các Kiện Tướng, Hội Đồng Liên Quân xin thông báo lịch diễn ra Sổ Sứ Mệnh 96 như sau: Thời gian: từ 01/12/2026 đến 06:00 ngày 13/01/2027 Sổ Sứ Mệnh 96 sẽ [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/ssm96/\">Thông báo SSM96</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/547108.png",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-01T11:22:56Z",
+      "crawled_at": "2026-12-02T07:42:41.944974",
+      "category": "tướng",
+      "priority": 1
+    },
+    {
+      "id": "900abc188178",
+      "title": "CÔNG BỐ KẾT QUẢ CREATOR CEREMONY 2026",
+      "link": "https://lienquan.garena.vn/cong-bo-ket-qua-creator-ceremony-2026/",
+      "summary": "<p>Xin chào các Kiện Tướng, Khép lại hành trình đồng hành và sáng tạo nội dung trong năm 2026, Creator Ceremony là dịp để nhìn lại những dấu ấn nổi bật, đồng thời vinh danh [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/cong-bo-ket-qua-creator-ceremony-2026/\">CÔNG BỐ KẾT QUẢ CREATOR CEREMONY 2026</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/4b6d8a8f-04a2-40c1-9568-b1d5394eaa25.jpg",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-01T11:09:04Z",
+      "crawled_at": "2026-12-02T07:42:42.852822",
+      "category": "tướng",
+      "priority": 1
+    },
     {
       "id": "355b867c4dc3",
       "title": "TỨ PHƯƠNG ĐẠI CHIẾN MÙA ĐÔNG 2026: TP. HỒ CHÍ MINH LÊN NGÔI VÔ ĐỊCH, KHẲNG ĐỊNH BẢN LĨNH VỚI CHỨC VÔ ĐỊCH THỨ 6",
@@ -1274,32 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-11-20T19:49:07.208539",
       "category": "tin tức",
-      "priority": 2
-    },
-    {
-      "id": "2feeebef3f8c",
-      "title": "Vừa sát thương, vừa hỗ trợ - Tướng mới Tây Du VNG: Đại Náo Tam Giới có gì đặc biệt?",
-      "link": "https://gamek.vn/vua-sat-thuong-vua-ho-tro-tuong-moi-tay-du-vng-dai-nao-tam-gioi-co-gi-dac-biet-178261120103937351.chn",
-      "summary": "Nhân dịp kỷ niệm 3 năm ra mắt, Tây Du VNG: Đại Náo Tam Giới chính thức giới thiệu phiên bản mới Nhiên Đăng Định Thiên, với tâm điểm là sự xuất hiện của Kim Tướng Thần Ma mới - Nhiên Đăng Cổ Phật.",
-      "image_url": "https://gamek.mediacdn.vn/thumb_w/1200/133514250583805952/2026/11/20/photo1795085358144-1795085360997115642670-17951459806921195195959.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-11-20T11:07:06.466112",
-      "category": "tướng mới",
-      "priority": 2
-    },
-    {
-      "id": "a0429f035792",
-      "title": "Hai nhân vật không thi đấu nhưng được nhắc đến nhiều nhất nhì sau khi CKTG 2026 kết thúc",
-      "link": "https://gamek.vn/hai-nhan-vat-khong-thi-dau-nhung-duoc-nhac-den-nhieu-nhat-nhi-sau-khi-cktg-2026-ket-thuc-178261118010321249.chn",
-      "summary": "Soyeon và Peanut không thi đấu CKTG 2026 bất kỳ phút giây nào nhưng lại được nhắc tên rất nhiều sau khi giải đấu kết thúc.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/11/18/cktg-4-1795017705298133033825-0-0-942-1800-crop-17950220620801228392430.png",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-11-19T03:00:23.164168",
-      "category": "esports",
       "priority": 2
     }
   ]
