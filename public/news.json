@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T10:00:25.462039",
+  "last_updated": "2026-12-04T07:07:59.255316",
   "total_news": 100,
   "news": [
     {
@@ -1082,6 +1082,32 @@
       "priority": 1
     },
     {
+      "id": "b668f5a034cf",
+      "title": "ĐTCL mùa 19: Leo rank là dễ với đội hình Rock Vayne",
+      "link": "https://gamek.vn/dtcl-mua-19-leo-rank-la-de-voi-doi-hinh-rock-vayne-178261203021811506.chn",
+      "summary": "Không dựa nhiều vào các tướng 5 vàng và chỉ cần unlock 2 mức, đội hình Rock Vayne đang tỏ ra rất hiệu quả ở ĐTCL mùa 19.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/3/dtcl-mua-19-doihinh-rockvayne-6-1796280760255259151548-0-0-942-1800-crop-179628542604915333575.png",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-04T07:07:33.237430",
+      "category": "tướng",
+      "priority": 2
+    },
+    {
+      "id": "84009d221348",
+      "title": "Hot girl Liên Quân nổi đình đám SEA Games ngày đấy lỡ \"phải lòng\" với Việt Nam, nhìn trang cá nhân mà CĐM thấy \"hòa tan\" không lối thoát",
+      "link": "https://gamek.vn/hot-girl-lien-quan-noi-dinh-dam-sea-games-ngay-day-lo-phai-long-voi-viet-nam-nhin-trang-ca-nhan-ma-cdm-thay-hoa-tan-khong-loi-thoat-178261202134631158.chn",
+      "summary": "Nữ tuyển thủ Thái Lan nổi tiếng, mới đây lại thu hút sự chú ý của fan Việt khi khoe loạt ảnh check-in cực ngọt tại TP.HCM.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/2/avatar1796193873425-1796193874208690791502.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-04T07:07:34.666229",
+      "category": "tin tức",
+      "priority": 2
+    },
+    {
       "id": "cc122ba92e9c",
       "title": "Phá bỏ mọi rào cản Tây Du – Tam Quốc – Phong Thần: Tự do kiến tạo đội hình trong mơ tại Phá Đảo Tam Giới VGP",
       "link": "https://gamek.vn/pha-bo-moi-rao-can-tay-du-tam-quoc-phong-than-tu-do-kien-tao-doi-hinh-trong-mo-tai-pha-dao-tam-gioi-vgp-178261202184345537.chn",
@@ -1274,32 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-11-23T08:45:14.231847",
       "category": "sự kiện",
-      "priority": 2
-    },
-    {
-      "id": "a67f56a7e92f",
-      "title": "MC Mai Dora bỗng dưng bị lôi vào drama Esport, trang cá nhân bị công kích",
-      "link": "https://gamek.vn/mc-mai-dora-bong-dung-bi-loi-vao-drama-esport-trang-ca-nhan-bi-cong-kich-17826112212510679.chn",
-      "summary": "Thời gian gần đây dù ít hoạt động Esports, cô nàng MC xinh đẹp vẫn bất ngờ nhận về nhiều bình luận kém duyên.",
-      "image_url": "https://gamek.mediacdn.vn/thumb_w/1200/133514250583805952/2026/11/22/avatar1795326476958-17953264777091658524624.jpeg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-11-22T10:55:51.500302",
-      "category": "esports",
-      "priority": 2
-    },
-    {
-      "id": "a96b91209bb0",
-      "title": "GTA 6 hứng bão đánh giá tiêu cực, game thủ nổi giận vì trò chơi bắt phải đứng đắn quá đà",
-      "link": "https://gamek.vn/gta-6-hung-bao-danh-gia-tieu-cuc-game-thu-noi-gian-vi-tro-choi-bat-phai-dung-dan-qua-da-178261121162913028.chn",
-      "summary": "Chỉ sau 24 giờ phát hành, GTA 6 đã phải đối mặt với làn sóng đánh giá tiêu cực trên Metacritic, với hơn 12.000 nhận xét không hài lòng.",
-      "image_url": "https://gamek.mediacdn.vn/thumb_w/1200/133514250583805952/2026/11/21/avatar1795254441016-17952544426371979962558.png",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-11-22T10:55:53.402453",
-      "category": "meta",
       "priority": 2
     }
   ]
