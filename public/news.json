@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T06:54:47.248917",
+  "last_updated": "2026-12-05T16:13:41.303768",
   "total_news": 100,
   "news": [
     {
@@ -1082,6 +1082,32 @@
       "priority": 1
     },
     {
+      "id": "104846daff01",
+      "title": "One Piece vén màn bí mật về thủ lĩnh người khổng lồ, Chiến Thần của Elbaf",
+      "link": "https://gamek.vn/one-piece-ven-man-bi-mat-ve-thu-linh-nguoi-khong-lo-chien-than-cua-elbaf-17826120519493262.chn",
+      "summary": "Chương mới của One Piece xác nhận Douzan từng dẫn dắt người khổng lồ Galleila sát cánh cùng Joy Boy chống lại liên quân của Nerona Imu.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/5/avatar1796474878788-17964748790191402457382.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-05T16:13:19.816065",
+      "category": "tin tức",
+      "priority": 2
+    },
+    {
+      "id": "0460d994c7a9",
+      "title": "Chơi gần 1.000 trận LMHT vẫn mắc kẹt ở rank Đồng, nam game thủ khiến cả cộng đồng phải ra tay giúp đỡ",
+      "link": "https://gamek.vn/choi-gan-1000-tran-lmht-van-mac-ket-o-rank-dong-nam-game-thu-khien-ca-cong-dong-phai-ra-tay-giup-do-178261203103038955.chn",
+      "summary": "Đặt mục tiêu chinh phục bậc rank Thách Đấu, nam game thủ này vẫn chưa thể thoát khỏi rank Đồng sau sáu tháng miệt mài leo hạng.",
+      "image_url": "https://gamek.mediacdn.vn/thumb_w/1200/133514250583805952/2026/12/3/avatar1796273214596-17962732149581167692836-0-131-941-1637-crop-1796273254343948923504.png",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-05T16:13:21.134219",
+      "category": "tin tức",
+      "priority": 2
+    },
+    {
       "id": "b668f5a034cf",
       "title": "ĐTCL mùa 19: Leo rank là dễ với đội hình Rock Vayne",
       "link": "https://gamek.vn/dtcl-mua-19-leo-rank-la-de-voi-doi-hinh-rock-vayne-178261203021811506.chn",
@@ -1274,32 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-11-24T17:16:26.590383",
       "category": "tin tức",
-      "priority": 2
-    },
-    {
-      "id": "aad07e6c9446",
-      "title": "Team Flash giành Huy chương Vàng Liên Quân Mobile tại Đại hội Thể thao toàn quốc 2026: Bản lĩnh lên tiếng sau những hoài nghi",
-      "link": "https://gamek.vn/team-flash-gianh-huy-chuong-vang-lien-quan-mobile-tai-dai-hoi-the-thao-toan-quoc-2026-ban-linh-len-tieng-sau-nhung-hoai-nghi-178261123171028557.chn",
-      "summary": "Vượt qua những nghi ngại về phong độ, Team Flash đã xuất sắc giành Huy chương Vàng bộ môn Liên Quân Mobile tại Đại hội Thể thao toàn quốc lần thứ X năm 2026.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/11/23/avatar1795427708304-1795427708854964705969-71-0-1013-1800-crop-1795428133441875710266.png",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-11-23T21:00:51.559334",
-      "category": "tin tức",
-      "priority": 2
-    },
-    {
-      "id": "e9ed59fcc053",
-      "title": "Nhập trend nàng thơ miền Tây, mẫu ảnh thả dáng và khoảnh khắc khiến fan \"thót tim\"",
-      "link": "https://gamek.vn/nhap-trend-nang-tho-mien-tay-mau-anh-tha-dang-va-khoanh-khac-khien-fan-thot-tim-178260818122243764.chn",
-      "summary": "Từng gây sốt với màn cosplay Airi, hot girl Liên Quân tiếp tục thu hút với loạt ảnh du lịch mới đăng tải.",
-      "image_url": "https://gamek.mediacdn.vn/thumb_w/1200/133514250583805952/2026/8/18/77179710925115729993114534715695703841635911n-085910-1787030433247-1787030433466552247624-453-0-1413-1536-crop-17870304932221523844702.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-11-23T08:45:14.231847",
-      "category": "sự kiện",
       "priority": 2
     }
   ]
