@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T16:11:34.305936",
+  "last_updated": "2026-12-10T06:39:41.021655",
   "total_news": 100,
   "news": [
     {
@@ -1108,6 +1108,19 @@
       "priority": 1
     },
     {
+      "id": "319e1f7ccd59",
+      "title": "Tựa game chất lượng này sắp chuyển sang trả phí, game thủ Steam nên nhanh tay thêm ngay vào thư viện, tiết kiệm tương đối tiền",
+      "link": "https://gamek.vn/tua-game-chat-luong-nay-sap-chuyen-sang-tra-phi-game-thu-steam-nen-nhanh-tay-them-ngay-vao-thu-vien-tiet-kiem-tuong-doi-tien-178261208101311475.chn",
+      "summary": "Không chỉ chuẩn bị đón nhận bản cập nhật quy mô lớn, tựa game này còn sắp chuyển sang mô hình trả phí sau gần hai năm cho phép game thủ trải nghiệm miễn phí.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/8/avatar1796710975337-1796710975576910099041.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-10T06:39:17.114174",
+      "category": "tin tức",
+      "priority": 2
+    },
+    {
       "id": "c422b099f8db",
       "title": "Được xem là đặc trưng của LCK nhưng vị tướng này sở hữu tỷ lệ thắng \"thê thảm\" ở mùa 2026",
       "link": "https://gamek.vn/duoc-xem-la-dac-trung-cua-lck-nhung-vi-tuong-nay-so-huu-ty-le-thang-the-tham-o-mua-2026-178261209170751407.chn",
@@ -1287,19 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-11-25T12:21:32.535278",
       "category": "sự kiện",
-      "priority": 2
-    },
-    {
-      "id": "fda6329c8df5",
-      "title": "Tặng 3 Tướng Cam, 125 lượt chiêu mộ, Tam Quốc: Mưu Định Thiên Hạ chính thức mở tải trước",
-      "link": "https://gamek.vn/tang-3-tuong-cam-125-luot-chieu-mo-tam-quoc-muu-dinh-thien-ha-chinh-thuc-mo-tai-truoc-178261125115515475.chn",
-      "summary": "Tam Quốc: Mưu Định Thiên Hạ chính thức mở tải trước tại Việt Nam từ ngày 25/11, Open Beta vào 10h ngày 26/11 với hàng loạt phúc lợi tân thủ, và Server Chủ Đề Cúp Châu Á với tổng giải thưởng hơn 1,2 tỷ đồng.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/11/25/avatar1795582406922-17955824073282000268616.png",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-11-25T12:21:34.652016",
-      "category": "tướng",
       "priority": 2
     }
   ]
