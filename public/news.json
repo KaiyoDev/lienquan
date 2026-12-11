@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-10T06:39:41.021655",
+  "last_updated": "2026-12-11T14:22:41.907613",
   "total_news": 100,
   "news": [
+    {
+      "id": "a32446ece7e0",
+      "title": "Thông báo gia hạn sự kiện Nữ Hoàng Âm Nhạc",
+      "link": "https://lienquan.garena.vn/thong-bao-gia-han-su-kien-nu-hoang-am-nhac/",
+      "summary": "<p>Thời gian qua, Hội đồng Liên Quân đã nhận được nhiều góp ý từ các Kiện tướng về tiến độ tích lũy Huy Hiệu Âm Nhạc trong sự kiện Nữ Hoàng Âm Nhạc. Do đó, [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/thong-bao-gia-han-su-kien-nu-hoang-am-nhac/\">Thông báo gia hạn sự kiện Nữ Hoàng Âm Nhạc</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/IMG-HOR-1660x1024-118816-seatalk-img-20261123-151526.j1pgxwgt8g.png",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-11T03:32:09Z",
+      "crawled_at": "2026-12-11T14:22:07.706729",
+      "category": "sự kiện",
+      "priority": 1
+    },
     {
       "id": "ca2e5cba6fd5",
       "title": "ĐIỀU CHỈNH GIỮA MÙA PB VẾT NỨT THỜI KHÔNG – 10.12.2026",
@@ -1108,6 +1121,19 @@
       "priority": 1
     },
     {
+      "id": "fe9cf0ab8012",
+      "title": "Đặt 14 phòng trong khách sạn Esports, kẻ gian kiếm lợi gần tỷ đồng",
+      "link": "https://gamek.vn/dat-14-phong-trong-khach-san-esports-ke-gian-kiem-loi-gan-ty-dong-178261211145204518.chn",
+      "summary": "Tháo gỡ rồi bán linh kiện máy tính trong phòng khách sạn, kẻ gian bị bắt tại trận.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/11/avatar1796975421014-17969754219251781601447-60-0-390-631-crop-17969754410971968025175.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-11T14:22:21.302117",
+      "category": "esports",
+      "priority": 2
+    },
+    {
       "id": "319e1f7ccd59",
       "title": "Tựa game chất lượng này sắp chuyển sang trả phí, game thủ Steam nên nhanh tay thêm ngay vào thư viện, tiết kiệm tương đối tiền",
       "link": "https://gamek.vn/tua-game-chat-luong-nay-sap-chuyen-sang-tra-phi-game-thu-steam-nen-nhanh-tay-them-ngay-vao-thu-vien-tiet-kiem-tuong-doi-tien-178261208101311475.chn",
@@ -1274,32 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-11-28T09:59:04.728430",
       "category": "esports",
-      "priority": 2
-    },
-    {
-      "id": "6a7715284bfa",
-      "title": "Nguyên một team Liên Quân bị xử phạt vĩnh viễn từ Garena",
-      "link": "https://gamek.vn/nguyen-mot-team-lien-quan-bi-xu-phat-vinh-vien-tu-garena-178261127113731174.chn",
-      "summary": "Cộng đồng Liên Quân Mobile Việt Nam vừa rúng động trước án phạt cấm thi đấu vĩnh viễn dành cho toàn bộ 6 thành viên đội tuyển Nghệ An tại Tứ Phương Đại Chiến Mùa Đông 2026.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/11/27/avatar1795754154228-179575415450487260271.png",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-11-27T07:36:54.089848",
-      "category": "esports",
-      "priority": 2
-    },
-    {
-      "id": "a1da0f8cdfcf",
-      "title": "Lan tỏa bản sắc Việt qua thế giới game và những sự kiện quốc tế",
-      "link": "https://gamek.vn/lan-toa-ban-sac-viet-qua-the-gioi-game-va-nhung-su-kien-quoc-te-178261125170115487.chn",
-      "summary": "Từ trang phục, hình ảnh trong game đến các sự kiện cộng đồng và giải đấu quốc tế, VNGGames đưa chất liệu Việt vào không gian giải trí số, đồng thời mở thêm cơ hội để bạn bè quốc tế nhận diện bản sắc Việt Nam.",
-      "image_url": "https://gamek.mediacdn.vn/thumb_w/1200/133514250583805952/2026/11/25/ext-vngg-lan-toa-van-hoa-game4-1795600698573-1795600699345700818796-0-0-862-1379-crop-1795600741171115355511.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-11-25T12:21:32.535278",
-      "category": "sự kiện",
       "priority": 2
     }
   ]
