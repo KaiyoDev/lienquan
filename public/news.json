@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T07:30:17.804615",
+  "last_updated": "2026-12-12T23:52:20.523253",
   "total_news": 100,
   "news": [
     {
@@ -1121,6 +1121,19 @@
       "priority": 1
     },
     {
+      "id": "8a64c7533eb0",
+      "title": "Check-in nhà đài trong tạo hình Furina, fan mừng cho nữ coser vì đã \"nổi tiếng\"",
+      "link": "https://gamek.vn/check-in-nha-dai-trong-tao-hinh-furina-fan-mung-cho-nu-coser-vi-da-noi-tieng-178261211145002747.chn",
+      "summary": "Sau sự kiện 10 năm Liên Quân, màn xuất hiện mới đây của nữ coser Meily  gây ấn tượng mạnh.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/11/85728982125865882151130527342153184313037232n-1796975287410533261850-256-0-971-1366-crop-17969753075191055614842.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-12T23:51:58.492218",
+      "category": "sự kiện",
+      "priority": 2
+    },
+    {
       "id": "8031e9ae160f",
       "title": "AI quá bá, game thủ dùng trí tuệ nhân tạo leo rank, top 1 cả bốn hệ nhân vật, nhà phát triển phải vào điều tra",
       "link": "https://gamek.vn/ai-qua-ba-game-thu-dung-tri-tue-nhan-tao-leo-rank-top-1-ca-bon-he-nhan-vat-nha-phat-trien-phai-vao-dieu-tra-178261207092419702.chn",
@@ -1287,19 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-12-01T09:51:27.067325",
       "category": "tướng",
-      "priority": 2
-    },
-    {
-      "id": "e0c64ac07afc",
-      "title": "Từ áo dài, nón lá đến sân khấu esports: Dấu ấn Việt trong thế giới game",
-      "link": "https://gamek.vn/tu-ao-dai-non-la-den-san-khau-esports-dau-an-viet-trong-the-gioi-game-178261201150625114.chn",
-      "summary": "Từ trang phục truyền thống xuất hiện trong game đến hình ảnh áo dài, nón lá trên sân khấu esports quốc tế, chất liệu văn hóa Việt đang được thể hiện qua nhiều trải nghiệm giải trí số.",
-      "image_url": "https://gamek.mediacdn.vn/thumb_w/1200/133514250583805952/2026/12/1/avatar1796112212411-17961122133521540951969-18-0-832-1302-crop-17961123128841401300823.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-01T09:51:29.360399",
-      "category": "esports",
       "priority": 2
     }
   ]
