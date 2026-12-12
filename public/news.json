@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T14:22:41.907613",
+  "last_updated": "2026-12-12T07:30:17.804615",
   "total_news": 100,
   "news": [
     {
@@ -1121,6 +1121,45 @@
       "priority": 1
     },
     {
+      "id": "8031e9ae160f",
+      "title": "AI quá bá, game thủ dùng trí tuệ nhân tạo leo rank, top 1 cả bốn hệ nhân vật, nhà phát triển phải vào điều tra",
+      "link": "https://gamek.vn/ai-qua-ba-game-thu-dung-tri-tue-nhan-tao-leo-rank-top-1-ca-bon-he-nhan-vat-nha-phat-trien-phai-vao-dieu-tra-178261207092419702.chn",
+      "summary": "Việc sử dụng trí tuệ nhân tạo để thống trị bảng xếp hạng đang khiến một game thủ trở thành tâm điểm chỉ trích, đồng thời buộc nhà phát triển phải chính thức vào cuộc.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/7/avatar1796611306811-17966113081851975881162.png",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-12T07:29:55.641325",
+      "category": "tin tức",
+      "priority": 2
+    },
+    {
+      "id": "471b560e0b57",
+      "title": "Để thúc đẩy khởi nghiệp sáng tạo, Thủ tướng đề nghị Nhà nước giữ vai trò \"khách hàng đầu tiên\"",
+      "link": "https://gamek.vn/de-thuc-day-khoi-nghiep-sang-tao-thu-tuong-de-nghi-nha-nuoc-giu-vai-tro-khach-hang-dau-tien-178261212123744188.chn",
+      "summary": "Không chỉ hoàn thiện thể chế và tháo gỡ các rào cản cho khởi nghiệp sáng tạo, người đứng đầu Chính phủ còn đề nghị các cơ quan quản lý Nhà nước là khách hàng đầu tiên cho các startup công nghệ.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/12/avatar1797053544183-1797053544483469258866.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-12T07:29:58.273438",
+      "category": "tướng",
+      "priority": 2
+    },
+    {
+      "id": "f917dfb618b1",
+      "title": "Mercury Nguyen khoe dáng \"hack\" tuổi, khẳng định sức nóng chưa thể hạ nhiệt của nữ trọng tài quyến rũ nhất làng Esports Việt Nam",
+      "link": "https://gamek.vn/mercury-nguyen-khoe-dang-hack-tuoi-khang-dinh-suc-nong-chua-the-ha-nhiet-cua-nu-trong-tai-quyen-ru-nhat-lang-esports-viet-nam-178261210144358856.chn",
+      "summary": "Dù đã rời xa ánh đèn sân đấu VCS, Mercury Nguyen vẫn khiến cộng đồng game thủ đứng ngồi không yên trước loạt ảnh khoe vóc dáng quyến rũ.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/10/imagepsd-24-094236-1796888534168-17968885345771590126916-77-0-613-1024-crop-17968885863071481432666.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-12T07:29:59.572589",
+      "category": "esports",
+      "priority": 2
+    },
+    {
       "id": "fe9cf0ab8012",
       "title": "Đặt 14 phòng trong khách sạn Esports, kẻ gian kiếm lợi gần tỷ đồng",
       "link": "https://gamek.vn/dat-14-phong-trong-khach-san-esports-ke-gian-kiem-loi-gan-ty-dong-178261211145204518.chn",
@@ -1260,45 +1299,6 @@
       "source_url": "https://gamek.vn/rss",
       "published_at": null,
       "crawled_at": "2026-12-01T09:51:29.360399",
-      "category": "esports",
-      "priority": 2
-    },
-    {
-      "id": "905b0b884f06",
-      "title": "Độc quyền: Phó Chủ tịch VIRESA Chu Tiến Đạt trước thềm UNION 2028: Khán giả Việt Nam là điều bất cứ tổ chức nào cũng muốn có!",
-      "link": "https://gamek.vn/doc-quyen-pho-chu-tich-viresa-chu-tien-dat-truoc-them-union-2028-khan-gia-viet-nam-la-dieu-bat-cu-to-chuc-nao-cung-muon-co-178261130152553558.chn",
-      "summary": "Trao đổi độc quyền về hành trình hướng tới \"siêu giải đấu\" UNION 2028, Tiến sĩ Chu Tiến Đạt - Phó Chủ tịch VIRESA đã có những chia sẻ đầy tâm huyết.",
-      "image_url": "https://gamek.mediacdn.vn/thumb_w/1200/133514250583805952/2026/11/30/photo2026-11-3014-20-19-1796026259910101094817-160-0-960-1280-crop-1796027062429884345500.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-11-30T20:59:28.145520",
-      "category": "esports",
-      "priority": 2
-    },
-    {
-      "id": "562b1358affc",
-      "title": "Trên tay JBL Quantum 520 sau 1 tuần trải nghiệm: Đẹp, êm, thời thượng, cực \"hợp vía\" với thế hệ game thủ trẻ",
-      "link": "https://gamek.vn/tren-tay-jbl-quantum-520-sau-1-tuan-trai-nghiem-dep-em-thoi-thuong-cuc-hop-via-voi-the-he-game-thu-tre-178261128231228887.chn",
-      "summary": "Gọn nhẹ, êm ái với thiết kế đa sắc màu cá tính cùng loạt công nghệ âm thanh định hướng chuẩn xác, JBL Quantum 520 không chỉ là trợ thủ đắc lực trong mọi trận đấu rank mà còn là món phụ kiện thời trang lý tưởng.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/11/28/avatar1795881986974-1795881987412453612649.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-11-29T08:27:22.283687",
-      "category": "tin tức",
-      "priority": 2
-    },
-    {
-      "id": "1dee58682a66",
-      "title": "Độc quyền: Chủ tịch SEAEF Đỗ Việt Hùng: Union 2028 là bước ngoặt lịch sử, đây chính là tương lai, là cơ hội của các bạn!",
-      "link": "https://gamek.vn/doc-quyen-chu-tich-seaef-do-viet-hung-union-2028-la-buoc-ngoat-lich-su-day-chinh-la-tuong-lai-la-co-hoi-cua-cac-ban-178261128111910964.chn",
-      "summary": "Trong cuộc trò chuyện độc quyền, Chủ tịch SEAEF Đỗ Việt Hùng đã hé lộ tham vọng kiến tạo nên \"siêu giải đấu\" Union 2028 quy tụ đủ 11 quốc gia Đông Nam Á, mở ra kỷ nguyên phát triển độc lập, bình đẳng và bền vững cho toàn bộ hệ sinh thái Esports khu vực.",
-      "image_url": "https://gamek.mediacdn.vn/thumb_w/1200/133514250583805952/2026/11/28/photo2026-11-2811-06-52-1795839412194953750321-215-0-1584-2190-crop-1795839438361454615231.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-11-28T09:59:04.728430",
       "category": "esports",
       "priority": 2
     }
