@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T16:33:05.194073",
+  "last_updated": "2026-12-16T07:55:46.803077",
   "total_news": 100,
   "news": [
     {
@@ -1147,6 +1147,32 @@
       "priority": 1
     },
     {
+      "id": "8210804d9992",
+      "title": "Nữ coser may mắn nhất làng esports: Nhan sắc nóng bỏng, chụp ảnh với GOAT nhưng vẫn không thoát khỏi kiếp... \"friendzone\"",
+      "link": "https://gamek.vn/nu-coser-may-man-nhat-lang-esports-nhan-sac-nong-bong-chup-anh-voi-goat-nhung-van-khong-thoat-khoi-kiep-friendzone-178261215142754988.chn",
+      "summary": "Dù sở hữu nhan sắc quyến rũ, nữ coser nổi tiếng người vẫn phải ngậm ngùi nhận \"nút like\" huyền thoại từ Faker.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/15/958127453186464252410563217560783070076732744n-101016-1797319535325-17973195355191384324743-261-0-826-1080-crop-17973195925401951596122.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-16T07:55:27.269670",
+      "category": "esports",
+      "priority": 2
+    },
+    {
+      "id": "d52f375c83e3",
+      "title": "\"Im hơi lặng tiếng\" thế nhưng đến cuối cùng, tựa game này lại đá bay các \"ông lớn\", trở thành game Esports thành công nhất",
+      "link": "https://gamek.vn/im-hoi-lang-tieng-the-nhung-den-cuoi-cung-tua-game-nay-lai-da-bay-cac-ong-lon-tro-thanh-game-esports-thanh-cong-nhat-178261216134937469.chn",
+      "summary": "Mobile Legends: Bang Bang vẫn âm thầm bứt phá để vượt mặt hàng loạt tượng đài, chính thức xưng vương làng Esports thế giới trong năm 2026.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/16/avatar1797403659722-17974036600661131416919-2-0-630-1200-crop-17974036869661701069885.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-16T07:55:28.526462",
+      "category": "esports",
+      "priority": 2
+    },
+    {
       "id": "404079e6554e",
       "title": "iOS 27.3 chính thức ra mắt: Siri AI tiếng Việt \"lột xác\", iPhone Duo đã có mở khóa bằng khuôn mặt như kỳ vọng",
       "link": "https://gamek.vn/ios-273-chinh-thuc-ra-mat-siri-ai-tieng-viet-lot-xac-iphone-duo-da-co-mo-khoa-bang-khuon-mat-nhu-ky-vong-178261215150253795.chn",
@@ -1274,32 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-12-09T16:11:16.125296",
       "category": "tướng",
-      "priority": 2
-    },
-    {
-      "id": "104846daff01",
-      "title": "One Piece vén màn bí mật về thủ lĩnh người khổng lồ, Chiến Thần của Elbaf",
-      "link": "https://gamek.vn/one-piece-ven-man-bi-mat-ve-thu-linh-nguoi-khong-lo-chien-than-cua-elbaf-17826120519493262.chn",
-      "summary": "Chương mới của One Piece xác nhận Douzan từng dẫn dắt người khổng lồ Galleila sát cánh cùng Joy Boy chống lại liên quân của Nerona Imu.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/5/avatar1796474878788-17964748790191402457382.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-05T16:13:19.816065",
-      "category": "tin tức",
-      "priority": 2
-    },
-    {
-      "id": "0460d994c7a9",
-      "title": "Chơi gần 1.000 trận LMHT vẫn mắc kẹt ở rank Đồng, nam game thủ khiến cả cộng đồng phải ra tay giúp đỡ",
-      "link": "https://gamek.vn/choi-gan-1000-tran-lmht-van-mac-ket-o-rank-dong-nam-game-thu-khien-ca-cong-dong-phai-ra-tay-giup-do-178261203103038955.chn",
-      "summary": "Đặt mục tiêu chinh phục bậc rank Thách Đấu, nam game thủ này vẫn chưa thể thoát khỏi rank Đồng sau sáu tháng miệt mài leo hạng.",
-      "image_url": "https://gamek.mediacdn.vn/thumb_w/1200/133514250583805952/2026/12/3/avatar1796273214596-17962732149581167692836-0-131-941-1637-crop-1796273254343948923504.png",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-05T16:13:21.134219",
-      "category": "tin tức",
       "priority": 2
     }
   ]
