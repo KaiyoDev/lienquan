@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-17T06:59:10.084114",
+  "last_updated": "2026-12-17T14:10:44.950443",
   "total_news": 100,
   "news": [
+    {
+      "id": "83841b12511e",
+      "title": "ĐĂNG NHẬP GIÁNG SINH NHẬN ZEPHYS CHÚ LÍNH BĂNG",
+      "link": "https://lienquan.garena.vn/dang-nhap-giang-sinh-nhan-zephys-chu-linh-bang/",
+      "summary": "<p>Hội đồng xin gửi tới các bạn sự kiện Đăng Nhập Giáng Sinh Thời gian: 17/12/2026 &#8211; 31/12/2026 Cơ chế sự kiện:  Trong thời gian diễn ra sự kiện, Kiện Tướng chỉ cần đăng nhập [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/dang-nhap-giang-sinh-nhan-zephys-chu-linh-bang/\">ĐĂNG NHẬP GIÁNG SINH NHẬN ZEPHYS CHÚ LÍNH BĂNG</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/IMG-HOR-1660x1024-123138-event-center.png",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-17T07:07:53Z",
+      "crawled_at": "2026-12-17T14:10:09.069147",
+      "category": "sự kiện",
+      "priority": 1
+    },
     {
       "id": "c25e682733b2",
       "title": "THÔNG BÁO VỀ VIỆC XỬ PHẠT VI PHẠM TRONG NGÀY 14/12/2026",
@@ -1287,19 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-12-10T06:39:17.114174",
       "category": "tin tức",
-      "priority": 2
-    },
-    {
-      "id": "c422b099f8db",
-      "title": "Được xem là đặc trưng của LCK nhưng vị tướng này sở hữu tỷ lệ thắng \"thê thảm\" ở mùa 2026",
-      "link": "https://gamek.vn/duoc-xem-la-dac-trung-cua-lck-nhung-vi-tuong-nay-so-huu-ty-le-thang-the-tham-o-mua-2026-178261209170751407.chn",
-      "summary": "Một vị tướng tưởng như \"mặc định phải chơi được ở LCK\" lại sở hữu tỷ lệ thắng \"thê thảm\".",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/9/avatar1796820064878-1796820065205954273276.png",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-09T16:11:16.125296",
-      "category": "tướng",
       "priority": 2
     }
   ]
