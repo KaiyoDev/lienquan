@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T07:37:37.902111",
+  "last_updated": "2026-12-19T13:57:16.380378",
   "total_news": 100,
   "news": [
     {
@@ -1160,6 +1160,19 @@
       "priority": 1
     },
     {
+      "id": "b9eac90e1974",
+      "title": "Đấu Trường Chân Lý Mùa 19:  Phiên bản giao thoa mạnh mẽ giữa game, âm nhạc và văn hóa",
+      "link": "https://gamek.vn/dau-truong-chan-ly-mua-19-phien-ban-giao-thoa-manh-me-giua-game-am-nhac-va-van-hoa-178261219162925221.chn",
+      "summary": "Với sự tổng hòa và kế thừa những yếu tố tinh hoa của các phiên bản cập nhật trước, \"Nhạc Hội Muôn Màu\" được kỳ vọng là mùa giải đáng trải nghiệm nhất của tựa game Đấu Trường Chân Lý từ trước đến nay.",
+      "image_url": "https://gamek.mediacdn.vn/thumb_w/1200/133514250583805952/2026/12/19/photo1797659791830-17976597919861100347451-17976725751521560640351.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-19T13:56:32.843501",
+      "category": "esports",
+      "priority": 2
+    },
+    {
       "id": "8210804d9992",
       "title": "Nữ coser may mắn nhất làng esports: Nhan sắc nóng bỏng, chụp ảnh với GOAT nhưng vẫn không thoát khỏi kiếp... \"friendzone\"",
       "link": "https://gamek.vn/nu-coser-may-man-nhat-lang-esports-nhan-sac-nong-bong-chup-anh-voi-goat-nhung-van-khong-thoat-khoi-kiep-friendzone-178261215142754988.chn",
@@ -1287,19 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-12-11T14:22:21.302117",
       "category": "esports",
-      "priority": 2
-    },
-    {
-      "id": "319e1f7ccd59",
-      "title": "Tựa game chất lượng này sắp chuyển sang trả phí, game thủ Steam nên nhanh tay thêm ngay vào thư viện, tiết kiệm tương đối tiền",
-      "link": "https://gamek.vn/tua-game-chat-luong-nay-sap-chuyen-sang-tra-phi-game-thu-steam-nen-nhanh-tay-them-ngay-vao-thu-vien-tiet-kiem-tuong-doi-tien-178261208101311475.chn",
-      "summary": "Không chỉ chuẩn bị đón nhận bản cập nhật quy mô lớn, tựa game này còn sắp chuyển sang mô hình trả phí sau gần hai năm cho phép game thủ trải nghiệm miễn phí.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/8/avatar1796710975337-1796710975576910099041.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-10T06:39:17.114174",
-      "category": "tin tức",
       "priority": 2
     }
   ]
