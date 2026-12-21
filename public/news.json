@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T07:07:34.145927",
+  "last_updated": "2026-12-21T17:43:27.400362",
   "total_news": 100,
   "news": [
     {
@@ -1160,6 +1160,19 @@
       "priority": 1
     },
     {
+      "id": "87c9e9992e9b",
+      "title": "Sau vụ tố đồng nghiệp quấy rối, tình hình hiện tại của nữ BLV Esports khiến fan tiếc nuối",
+      "link": "https://gamek.vn/sau-vu-to-dong-nghiep-quay-roi-tinh-hinh-hien-tai-cua-nu-blv-esports-khien-fan-tiec-nuoi-178261221134806296.chn",
+      "summary": "Hai năm sau lùm xùm, cô nàng bình luận viên kỳ cựu Yibijie ngày càng thưa thớt thông tin trên mạng xã hội.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/21/screenshot-2026-12-19-164414-164635-1797835543941-17978355448961109704138-120-0-676-1062-crop-17978355838301424889970.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-21T17:43:07.188891",
+      "category": "esports",
+      "priority": 2
+    },
+    {
       "id": "b9eac90e1974",
       "title": "Đấu Trường Chân Lý Mùa 19:  Phiên bản giao thoa mạnh mẽ giữa game, âm nhạc và văn hóa",
       "link": "https://gamek.vn/dau-truong-chan-ly-mua-19-phien-ban-giao-thoa-manh-me-giua-game-am-nhac-va-van-hoa-178261219162925221.chn",
@@ -1286,19 +1299,6 @@
       "source_url": "https://gamek.vn/rss",
       "published_at": null,
       "crawled_at": "2026-12-12T07:29:59.572589",
-      "category": "esports",
-      "priority": 2
-    },
-    {
-      "id": "fe9cf0ab8012",
-      "title": "Đặt 14 phòng trong khách sạn Esports, kẻ gian kiếm lợi gần tỷ đồng",
-      "link": "https://gamek.vn/dat-14-phong-trong-khach-san-esports-ke-gian-kiem-loi-gan-ty-dong-178261211145204518.chn",
-      "summary": "Tháo gỡ rồi bán linh kiện máy tính trong phòng khách sạn, kẻ gian bị bắt tại trận.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/11/avatar1796975421014-17969754219251781601447-60-0-390-631-crop-17969754410971968025175.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-11T14:22:21.302117",
       "category": "esports",
       "priority": 2
     }
