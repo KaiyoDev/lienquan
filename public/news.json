@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-22T07:25:13.151533",
+  "last_updated": "2026-12-22T15:41:02.350819",
   "total_news": 100,
   "news": [
+    {
+      "id": "453a5313573e",
+      "title": "🎄 MỞ QUÀ GIÁNG SINH, SĂN QUÂN HUY CÙNG SHOPEE X LIÊN QUÂN MOBILE!",
+      "link": "https://lienquan.garena.vn/%f0%9f%8e%84-mo-qua-giang-sinh-san-quan-huy-cung-shopee-x-lien-quan-mobile/",
+      "summary": "<p>Kiện Tướng thường ước gì khi viết thư cho ông già Noel? Có người mong một chiếc tai nghe mới để bật mic cùng đồng đội. Có người chỉ chờ đủ Quân Huy để tướng [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/%f0%9f%8e%84-mo-qua-giang-sinh-san-quan-huy-cung-shopee-x-lien-quan-mobile/\">🎄 MỞ QUÀ GIÁNG SINH, SĂN QUÂN HUY CÙNG SHOPEE X LIÊN QUÂN MOBILE!</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/860-x-400.jpg",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-22T11:16:22Z",
+      "crawled_at": "2026-12-22T15:40:32.206044",
+      "category": "sự kiện",
+      "priority": 1
+    },
     {
       "id": "83841b12511e",
       "title": "ĐĂNG NHẬP GIÁNG SINH NHẬN ZEPHYS CHÚ LÍNH BĂNG",
@@ -1287,19 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-12-12T07:29:58.273438",
       "category": "tướng",
-      "priority": 2
-    },
-    {
-      "id": "f917dfb618b1",
-      "title": "Mercury Nguyen khoe dáng \"hack\" tuổi, khẳng định sức nóng chưa thể hạ nhiệt của nữ trọng tài quyến rũ nhất làng Esports Việt Nam",
-      "link": "https://gamek.vn/mercury-nguyen-khoe-dang-hack-tuoi-khang-dinh-suc-nong-chua-the-ha-nhiet-cua-nu-trong-tai-quyen-ru-nhat-lang-esports-viet-nam-178261210144358856.chn",
-      "summary": "Dù đã rời xa ánh đèn sân đấu VCS, Mercury Nguyen vẫn khiến cộng đồng game thủ đứng ngồi không yên trước loạt ảnh khoe vóc dáng quyến rũ.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/10/imagepsd-24-094236-1796888534168-17968885345771590126916-77-0-613-1024-crop-17968885863071481432666.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-12T07:29:59.572589",
-      "category": "esports",
       "priority": 2
     }
   ]
