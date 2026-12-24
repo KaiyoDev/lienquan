@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-24T09:58:47.607890",
+  "last_updated": "2026-12-24T17:10:31.437753",
   "total_news": 100,
   "news": [
+    {
+      "id": "5becb40702f2",
+      "title": "Thông báo bảo trì tính năng đăng nhập bằng Facebook trên napthe.vn",
+      "link": "https://lienquan.garena.vn/thong-bao-bao-tri-tinh-nang-dang-nhap-bang-facebook-tren-napthe-vn/",
+      "summary": "<p>Hội đồng xin thông báo hiện tại tính năng đăng nhập bằng Facebook trên napthe.vn đang được bảo trì. Trong thời gian này, Kiện Tướng bị ảnh hưởng có thể nạp bằng UID. ​ Rất [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/thong-bao-bao-tri-tinh-nang-dang-nhap-bang-facebook-tren-napthe-vn/\">Thông báo bảo trì tính năng đăng nhập bằng Facebook trên napthe.vn</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/deepix_image_20261224_181430.png",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-24T11:14:58Z",
+      "crawled_at": "2026-12-24T17:09:57.870869",
+      "category": "tướng",
+      "priority": 1
+    },
     {
       "id": "99d5cf9e4f50",
       "title": "CẬP NHẬT HỆ THỐNG GIẤY VẼ BÙA – RA MẮT GIẤY VẼ BÙA TUYỆT PHẨM",
@@ -1199,6 +1212,19 @@
       "priority": 1
     },
     {
+      "id": "2e09b142e54f",
+      "title": "FC Online Year-End Gala 2026 trở lại với 20 hạng mục giải thưởng",
+      "link": "https://gamek.vn/fc-online-year-end-gala-2026-tro-lai-voi-20-hang-muc-giai-thuong-17826122418110022.chn",
+      "summary": "FC Online tiếp tục mang đến Year-End Gala 2026 – sự kiện dành riêng cho cộng đồng Nhà Sáng Tạo quy tụ nhiều cái tên nổi tiếng của Esports Việt.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/24/avatar1798110530024-1798110530308335032424.png",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-24T17:10:10.838578",
+      "category": "sự kiện",
+      "priority": 2
+    },
+    {
       "id": "663a4187c8e0",
       "title": "Nữ BLV Esports xinh đẹp bất ngờ lên bài xác nhận chia tay bạn trai tuyển thủ",
       "link": "https://gamek.vn/nu-blv-esports-xinh-dep-bat-ngo-len-bai-xac-nhan-chia-tay-ban-trai-tuyen-thu-178261224104351793.chn",
@@ -1274,32 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-12-15T16:32:43.700407",
       "category": "tin tức",
-      "priority": 2
-    },
-    {
-      "id": "c5d9bfa01cf7",
-      "title": "Nữ nhân viên văn phòng bất ngờ thử cosplay, màn \"lột xác\" hút tương tác ngoài mong đợi!",
-      "link": "https://gamek.vn/nu-nhan-vien-van-phong-bat-ngo-thu-cosplay-man-lot-xac-hut-tuong-tac-ngoai-mong-doi-178261214151815949.chn",
-      "summary": "Dù gắn nhãn \"Nội dung AI\" nhưng hình ảnh cosplay tướng game của cô gái vẫn nhận \"bão\" tim, cơn mưa lời khen khiến chính chủ cũng bất ngờ!",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/14/mber-27-2026-co-the-la-hinh-anh-ve-do-uong-va-van-ban-1796789259138949991199-110909-1797236197385-1797236197758787989056-567-0-1136-1086-crop-17972362155701371167929.jpeg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-14T22:08:24.331214",
-      "category": "sự kiện",
-      "priority": 2
-    },
-    {
-      "id": "10db1782f4a5",
-      "title": "\"Vợ quốc dân\" của anh em game thủ Liên Quân trổ tài cosplay, lập tức \"gây bão\" vì quá dễ thương",
-      "link": "https://gamek.vn/vo-quoc-dan-cua-anh-em-game-thu-lien-quan-tro-tai-cosplay-lap-tuc-gay-bao-vi-qua-de-thuong-178261214131538462.chn",
-      "summary": "Mimeo mới đây đã khiến cộng đồng Liên Quân Mobile Việt Nam mê mẩn với bộ ảnh cosplay bất ngờ.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/14/9351500981221534731613881867309576969172808156n-101951-1797228840991-1797228842376135781289-383-0-948-1080-crop-1797228885483578878969.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-14T22:08:25.955549",
-      "category": "sự kiện",
       "priority": 2
     }
   ]
