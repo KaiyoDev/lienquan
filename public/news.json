@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-25T02:56:35.470862",
+  "last_updated": "2026-12-25T10:05:42.601070",
   "total_news": 100,
   "news": [
+    {
+      "id": "dd40c3856fe8",
+      "title": "Tổng hợp sự kiện Sanrio characters",
+      "link": "https://lienquan.garena.vn/tong-hop-su-kien-sanrio-characters/",
+      "summary": "<p>Đăng ký trước nhận quà! Tặng miễn phí Vé Quay Sanrio characters để có cơ hội sở hữu trang phục hợp tác đặc biệt Sanrio characters Thời gian sự kiện: 25/12/2026 &#8211; 05/01/2027 Lối vào [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/tong-hop-su-kien-sanrio-characters/\">Tổng hợp sự kiện Sanrio characters</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/SeaTalk_IMG_20261225_152757.png",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-25T08:39:44Z",
+      "crawled_at": "2026-12-25T10:05:07.679336",
+      "category": "sự kiện",
+      "priority": 1
+    },
     {
       "id": "5becb40702f2",
       "title": "Thông báo bảo trì tính năng đăng nhập bằng Facebook trên napthe.vn",
@@ -1212,6 +1225,19 @@
       "priority": 1
     },
     {
+      "id": "8670e1ec0974",
+      "title": "Đột Kích sẽ tiếp tục hành trình ở EWC 2027",
+      "link": "https://gamek.vn/dot-kich-se-tiep-tuc-hanh-trinh-o-ewc-2027-178261225144319145.chn",
+      "summary": "Trong khi nhiều môn Esports vẫn chưa công bố, thì EWC 2027 đã xác định sự góp mặt của bộ môn Đột Kích (CrossFire).",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/25/avatar1798184068814-1798184070546874342948.png",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-25T10:05:20.467549",
+      "category": "esports",
+      "priority": 2
+    },
+    {
       "id": "2e09b142e54f",
       "title": "FC Online Year-End Gala 2026 trở lại với 20 hạng mục giải thưởng",
       "link": "https://gamek.vn/fc-online-year-end-gala-2026-tro-lai-voi-20-hang-muc-giai-thuong-17826122418110022.chn",
@@ -1274,32 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-12-16T07:55:27.269670",
       "category": "esports",
-      "priority": 2
-    },
-    {
-      "id": "d52f375c83e3",
-      "title": "\"Im hơi lặng tiếng\" thế nhưng đến cuối cùng, tựa game này lại đá bay các \"ông lớn\", trở thành game Esports thành công nhất",
-      "link": "https://gamek.vn/im-hoi-lang-tieng-the-nhung-den-cuoi-cung-tua-game-nay-lai-da-bay-cac-ong-lon-tro-thanh-game-esports-thanh-cong-nhat-178261216134937469.chn",
-      "summary": "Mobile Legends: Bang Bang vẫn âm thầm bứt phá để vượt mặt hàng loạt tượng đài, chính thức xưng vương làng Esports thế giới trong năm 2026.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/16/avatar1797403659722-17974036600661131416919-2-0-630-1200-crop-17974036869661701069885.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-16T07:55:28.526462",
-      "category": "esports",
-      "priority": 2
-    },
-    {
-      "id": "404079e6554e",
-      "title": "iOS 27.3 chính thức ra mắt: Siri AI tiếng Việt \"lột xác\", iPhone Duo đã có mở khóa bằng khuôn mặt như kỳ vọng",
-      "link": "https://gamek.vn/ios-273-chinh-thuc-ra-mat-siri-ai-tieng-viet-lot-xac-iphone-duo-da-co-mo-khoa-bang-khuon-mat-nhu-ky-vong-178261215150253795.chn",
-      "summary": "Bản cập nhật iOS 27.3 vừa chính thức ra mắt với tâm điểm là Siri AI nói tiếng Việt nhờ sức mạnh của Google Gemini, đi kèm tính năng mở khóa khuôn mặt màn hình ngoài và đại tu ứng dụng Sức khỏe.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/15/images-21-1797321637072-17973216376382130222497-4-0-391-739-crop-1797321716085713839753.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-15T16:32:43.700407",
-      "category": "tin tức",
       "priority": 2
     }
   ]
