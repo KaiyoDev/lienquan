@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-26T02:49:57.104514",
+  "last_updated": "2026-12-26T09:35:43.596779",
   "total_news": 100,
   "news": [
+    {
+      "id": "c6b65384f2ca",
+      "title": "Garena công bố lộ trình thể thao điện tử Liên Quân Mobile năm 2027, tâm điểm là giải đấu AoV Champions League mới cùng các cơ hội thi đấu quốc tế được mở rộng",
+      "link": "https://lienquan.garena.vn/lo-trinh-the-thao-dien-tu-lien-quan-mobile-nam-2027/",
+      "summary": "<p>Việt Nam, 26 tháng 12 năm 2026 — Hôm nay, Garena chính thức công bố lộ trình thể thao điện tử năm 2027 của Liên Quân Mobile ngay trong ngày khai mạc Vòng Chung kết [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/lo-trinh-the-thao-dien-tu-lien-quan-mobile-nam-2027/\">Garena công bố lộ trình thể thao điện tử Liên Quân Mobile năm 2027, tâm điểm là giải đấu AoV Champions League mới cùng các cơ hội thi đấu quốc tế được mở rộng</a> appeared first on <a href=\"https://lienquan.garena.vn\"",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/SeaTalk_IMG_20261225_210324.png",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-26T06:00:03Z",
+      "crawled_at": "2026-12-26T09:35:14.192982",
+      "category": "esports",
+      "priority": 1
+    },
     {
       "id": "dd40c3856fe8",
       "title": "Tổng hợp sự kiện Sanrio characters",
@@ -1225,6 +1238,19 @@
       "priority": 1
     },
     {
+      "id": "53a6d096ef6c",
+      "title": "Hot girl Liên Quân đẹp \"bừng sáng\" trong khoảnh khắc đón tuổi mới, ngập tràn hoa và quà hiệu",
+      "link": "https://gamek.vn/hot-girl-lien-quan-dep-bung-sang-trong-khoanh-khac-don-tuoi-moi-ngap-tran-hoa-va-qua-hieu-178261224115217718.chn",
+      "summary": "Nhan sắc của Châu Ngọc Như dưới ánh nến khiến hội anh em \"lụy tim\"!",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/24/798906029916256690n-17442548759861535345580-1744256483232-1744256483963265860707-110739-1798087767794-179808776928215286515-333-0-621-550-crop-17980877983331925965562.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-26T09:35:25.751103",
+      "category": "sự kiện",
+      "priority": 2
+    },
+    {
       "id": "8670e1ec0974",
       "title": "Đột Kích sẽ tiếp tục hành trình ở EWC 2027",
       "link": "https://gamek.vn/dot-kich-se-tiep-tuc-hanh-trinh-o-ewc-2027-178261225144319145.chn",
@@ -1273,32 +1299,6 @@
       "source_url": "https://gamek.vn/rss",
       "published_at": null,
       "crawled_at": "2026-12-21T17:43:07.188891",
-      "category": "esports",
-      "priority": 2
-    },
-    {
-      "id": "b9eac90e1974",
-      "title": "Đấu Trường Chân Lý Mùa 19:  Phiên bản giao thoa mạnh mẽ giữa game, âm nhạc và văn hóa",
-      "link": "https://gamek.vn/dau-truong-chan-ly-mua-19-phien-ban-giao-thoa-manh-me-giua-game-am-nhac-va-van-hoa-178261219162925221.chn",
-      "summary": "Với sự tổng hòa và kế thừa những yếu tố tinh hoa của các phiên bản cập nhật trước, \"Nhạc Hội Muôn Màu\" được kỳ vọng là mùa giải đáng trải nghiệm nhất của tựa game Đấu Trường Chân Lý từ trước đến nay.",
-      "image_url": "https://gamek.mediacdn.vn/thumb_w/1200/133514250583805952/2026/12/19/photo1797659791830-17976597919861100347451-17976725751521560640351.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-19T13:56:32.843501",
-      "category": "esports",
-      "priority": 2
-    },
-    {
-      "id": "8210804d9992",
-      "title": "Nữ coser may mắn nhất làng esports: Nhan sắc nóng bỏng, chụp ảnh với GOAT nhưng vẫn không thoát khỏi kiếp... \"friendzone\"",
-      "link": "https://gamek.vn/nu-coser-may-man-nhat-lang-esports-nhan-sac-nong-bong-chup-anh-voi-goat-nhung-van-khong-thoat-khoi-kiep-friendzone-178261215142754988.chn",
-      "summary": "Dù sở hữu nhan sắc quyến rũ, nữ coser nổi tiếng người vẫn phải ngậm ngùi nhận \"nút like\" huyền thoại từ Faker.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/15/958127453186464252410563217560783070076732744n-101016-1797319535325-17973195355191384324743-261-0-826-1080-crop-17973195925401951596122.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-16T07:55:27.269670",
       "category": "esports",
       "priority": 2
     }
