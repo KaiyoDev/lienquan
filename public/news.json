@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-27T23:36:14.399833",
+  "last_updated": "2026-12-28T05:33:29.090543",
   "total_news": 100,
   "news": [
+    {
+      "id": "09247990d0c4",
+      "title": "Nạp Quân Huy chào năm mới 2027!",
+      "link": "https://lienquan.garena.vn/nap-quan-huy-chao-nam-moi-2027/",
+      "summary": "<p>Thời gian diễn ra Sự kiện diễn ra từ 00:00:00 ngày 01/01/2027 đến 23:59:59 ngày 07/01/2027. &#160; Nội dung sự kiện &#38; Phần thưởng Trong thời gian sự kiện, khi nạp tích lũy Quân Huy đạt [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/nap-quan-huy-chao-nam-moi-2027/\">Nạp Quân Huy chào năm mới 2027!</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/cl51451_v1_1.png",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-28T04:02:44Z",
+      "crawled_at": "2026-12-28T05:32:59.477411",
+      "category": "sự kiện",
+      "priority": 1
+    },
     {
       "id": "c6b65384f2ca",
       "title": "Garena công bố lộ trình thể thao điện tử Liên Quân Mobile năm 2027, tâm điểm là giải đấu AoV Champions League mới cùng các cơ hội thi đấu quốc tế được mở rộng",
@@ -1287,19 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-12-24T17:10:10.838578",
       "category": "sự kiện",
-      "priority": 2
-    },
-    {
-      "id": "663a4187c8e0",
-      "title": "Nữ BLV Esports xinh đẹp bất ngờ lên bài xác nhận chia tay bạn trai tuyển thủ",
-      "link": "https://gamek.vn/nu-blv-esports-xinh-dep-bat-ngo-len-bai-xac-nhan-chia-tay-ban-trai-tuyen-thu-178261224104351793.chn",
-      "summary": "LPL lại có một cặp đôi đường ai nấy đi, cặp đôi lần này xác nhận chia tay văn minh, êm đẹp.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/24/5f331be8ly1gl5b5d3v42j21sc2ds4qw-120333-1798083558889-1798083561027675184058-240-0-542-576-crop-17980835958011490887370.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-24T09:58:29.273053",
-      "category": "esports",
       "priority": 2
     }
   ]
