@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-29T07:58:34.596401",
+  "last_updated": "2026-12-29T16:26:10.202842",
   "total_news": 100,
   "news": [
+    {
+      "id": "74b7277825cf",
+      "title": "THÔNG BÁO VỀ BẢO MẬT TÀI KHOẢN LIÊN QUÂN",
+      "link": "https://lienquan.garena.vn/thong-bao-ve-bao-mat-tai-khoan-lien-quan/",
+      "summary": "<p>Thời gian gần đây, Hội đồng ghi nhận tình trạng xuất hiện nhiều đường dẫn và giao diện giả mạo các kênh chính thống của Liên Quân trên mạng xã hội nhằm thu thập trái [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/thong-bao-ve-bao-mat-tai-khoan-lien-quan/\">THÔNG BÁO VỀ BẢO MẬT TÀI KHOẢN LIÊN QUÂN</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/Thong-bao-bao-mat-tai-khoan-Lien-Quan-860x400-v2.webp",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-29T08:43:35Z",
+      "crawled_at": "2026-12-29T16:25:36.376709",
+      "category": "tin tức",
+      "priority": 1
+    },
     {
       "id": "09247990d0c4",
       "title": "Nạp Quân Huy chào năm mới 2027!",
@@ -1286,19 +1299,6 @@
       "source_url": "https://gamek.vn/rss",
       "published_at": null,
       "crawled_at": "2026-12-29T00:35:02.006001",
-      "category": "tin tức",
-      "priority": 2
-    },
-    {
-      "id": "bbeb1af2823c",
-      "title": "FPL khép lại hành trình cổ tích tại AIC 2026, mở ra tương lai sáng rực cho Liên Quân Mobile Việt",
-      "link": "https://gamek.vn/fpl-khep-lai-hanh-trinh-co-tich-tai-aic-2026-mo-ra-tuong-lai-sang-ruc-cho-lien-quan-mobile-viet-178261227153156122.chn",
-      "summary": "Dừng bước ở vị trí Top 3 sau hai loạt trận BO7 căng thẳng trước ANK Gaming và Tenacity, FPT Polytechnic vẫn xứng đáng nhận được những lời ngợi khen lớn nhất bởi bản lĩnh thi đấu phi thường và tinh thần không bỏ cuộc.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/27/avatar1798360133083-1798360133999494343683-44-0-570-1004-crop-17983601899321248270496.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-27T14:21:14.559083",
       "category": "tin tức",
       "priority": 2
     }
