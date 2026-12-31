@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T00:57:23.279461",
+  "last_updated": "2026-12-31T07:51:07.857157",
   "total_news": 100,
   "news": [
     {
@@ -1264,6 +1264,32 @@
       "priority": 1
     },
     {
+      "id": "bd015cb84b48",
+      "title": "\"Tiên cá lên bờ\", nữ MC Liên Quân xinh đẹp ngày càng cuốn hút!",
+      "link": "https://gamek.vn/tien-ca-len-bo-nu-mc-lien-quan-xinh-dep-ngay-cang-cuon-hut-178261231092300716.chn",
+      "summary": "Gia nhập Liên Quân năm 2024, Như Bình để lại nhiều dấu ấn sâu đậm trong lòng cộng đồng.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/31/9870867081221329492494164215503732380334624013n-110949-1798683504139-17986835053531370956305-199-0-1003-1536-crop-17986835573961477328799.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-31T07:50:44.135318",
+      "category": "tin tức",
+      "priority": 2
+    },
+    {
+      "id": "3b3958880115",
+      "title": "Lần đầu tiên Garena tổ chức đêm SỰ KIỆN BÌNH CHỌN ĐỘI HÌNH TIÊU BIỂU 2027 cho FC Online và FC Mobile Việt Nam, quy tụ dàn danh thủ và chuyên gia bóng đá hàng đầu",
+      "link": "https://gamek.vn/lan-dau-tien-garena-to-chuc-dem-su-kien-binh-chon-doi-hinh-tieu-bieu-2027-cho-fc-online-va-fc-mobile-viet-nam-quy-tu-dan-danh-thu-va-chuyen-gia-bong-da-hang-dau-178261231103249649.chn",
+      "summary": "Dàn danh thủ và chuyên gia bóng đá Việt Nam cùng hội tụ bình chọn Đội hình tiêu biểu 2027 cho FC Online và FC Mobile.",
+      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/31/avatar1798687835781-17986878370101840801000-0-0-1047-2000-crop-17986879242641145486290.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2026-12-31T07:50:45.338341",
+      "category": "sự kiện",
+      "priority": 2
+    },
+    {
       "id": "1845097fa43f",
       "title": "Fanfic Dragon Ball Kakumei sắp có anime, viết tiếp trang sử của nhóm chiến binh Z sau Giải đấu Sức mạnh",
       "link": "https://gamek.vn/fanfic-dragon-ball-kakumei-sap-co-anime-viet-tiep-trang-su-cua-nhom-chien-binh-z-sau-giai-dau-suc-manh-178261230155717322.chn",
@@ -1274,32 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-12-30T11:39:39.480749",
       "category": "esports",
-      "priority": 2
-    },
-    {
-      "id": "dda033732fee",
-      "title": "Game thủ LMHT sắp có tựa game mô phỏng làm HLV eSports, tự tay xây dựng đội hình và chinh phục chức vô địch thế giới",
-      "link": "https://gamek.vn/game-thu-lmht-sap-co-tua-game-mo-phong-lam-hlv-esports-tu-tay-xay-dung-doi-hinh-va-chinh-phuc-chuc-vo-dich-the-gioi-178261229102157881.chn",
-      "summary": "Lấy cảm hứng từ đấu trường Liên Minh Huyền Thoại chuyên nghiệp, tựa game này hứa hẹn mang đến trải nghiệm tương tự Football Manager nhưng dành riêng cho những tín đồ MOBA.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/29/avatar1798527713117-1798527713771431419998.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-30T11:39:40.912236",
-      "category": "esports",
-      "priority": 2
-    },
-    {
-      "id": "5cc37b57351d",
-      "title": "Phản cảm trang phục \"biến tướng\" tại lễ hội dân tộc Mông: Cách tân hay phá nát truyền thống?",
-      "link": "https://gamek.vn/phan-cam-trang-phuc-bien-tuong-tai-le-hoi-dan-toc-mong-cach-tan-hay-pha-nat-truyen-thong-178261228134623058.chn",
-      "summary": "Cô gái diện trang phục \"cách tân\" hở hang tại lễ hội, đang hứng chịu làn sóng chỉ trích gay gắt từ cộng đồng mạng.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/28/avatar1798440314260-17984403146762124110926-2-0-355-674-crop-17984403473411823027922.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-29T00:34:56.879975",
-      "category": "skin",
       "priority": 2
     }
   ]
