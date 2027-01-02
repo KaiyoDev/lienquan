@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T20:44:24.084979",
+  "last_updated": "2027-01-02T01:52:30.491017",
   "total_news": 100,
   "news": [
     {
@@ -1264,6 +1264,19 @@
       "priority": 1
     },
     {
+      "id": "69994118b71a",
+      "title": "Acer khởi động tuần lễ ưu đãi laptop gaming hướng đến Predator League 2027",
+      "link": "https://gamek.vn/acer-khoi-dong-tuan-le-uu-dai-laptop-gaming-huong-den-predator-league-2027-178261231174245896.chn",
+      "summary": "Từ ngày 01 đến hết 10/1/2027, Acer triển khai chương trình Predator League Week Promotion với mức giảm trực tiếp 1.000.000 đồng cho các mẫu Gaming Aspire, Nitro và Predator thuộc danh sách ưu đãi, nhân dịp vòng chung kết giải đấu APAC Predator League 2027 tại Việt Nam.",
+      "image_url": "https://gamek.mediacdn.vn/thumb_w/1200/133514250583805952/2026/12/31/photo1798614565324-17986145663661632501372-17987137681151342526327.jpg",
+      "source": "GameK.vn",
+      "source_url": "https://gamek.vn/rss",
+      "published_at": null,
+      "crawled_at": "2027-01-02T01:52:12.559666",
+      "category": "esports",
+      "priority": 2
+    },
+    {
       "id": "bd015cb84b48",
       "title": "\"Tiên cá lên bờ\", nữ MC Liên Quân xinh đẹp ngày càng cuốn hút!",
       "link": "https://gamek.vn/tien-ca-len-bo-nu-mc-lien-quan-xinh-dep-ngay-cang-cuon-hut-178261231092300716.chn",
@@ -1287,19 +1300,6 @@
       "published_at": null,
       "crawled_at": "2026-12-31T07:50:45.338341",
       "category": "sự kiện",
-      "priority": 2
-    },
-    {
-      "id": "1845097fa43f",
-      "title": "Fanfic Dragon Ball Kakumei sắp có anime, viết tiếp trang sử của nhóm chiến binh Z sau Giải đấu Sức mạnh",
-      "link": "https://gamek.vn/fanfic-dragon-ball-kakumei-sap-co-anime-viet-tiep-trang-su-cua-nhom-chien-binh-z-sau-giai-dau-suc-manh-178261230155717322.chn",
-      "summary": "Giữa lúc chờ đợi bước đi chính thức tiếp theo từ Toei Animation và Shueisha, cộng đồng Dragon Ball vừa đón tin vui lớn khi dự án fan manga nổi tiếng Dragon Ball Kakumei hé lộ trailer anime đầu tiên.",
-      "image_url": "https://gamek.mediacdn.vn/133514250583805952/2026/12/30/avatar1798620910881-1798620912452164987697.jpg",
-      "source": "GameK.vn",
-      "source_url": "https://gamek.vn/rss",
-      "published_at": null,
-      "crawled_at": "2026-12-30T11:39:39.480749",
-      "category": "esports",
       "priority": 2
     }
   ]
